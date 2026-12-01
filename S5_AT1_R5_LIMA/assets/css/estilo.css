@@ -1,0 +1,199 @@
+
+/* Mantém os elementos organizados e evita problemas de tamanho */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #101820; /* Fundo escuro para destacar o conteúdo */
+    color: #e5edf1; /* Texto claro para facilitar a leitura */
+}
+
+/* Cabeçalho com azul escuro para combinar com o tema */
+#cabecalho-principal {
+    background-color: #1b2b38;
+    color: white;
+    text-align: center;
+    padding: 18px;
+    border-bottom: 3px solid #287a91; /* Detalhe azul para destacar o cabeçalho */
+}
+
+#cabecalho-principal h1 {
+    margin-bottom: 5px;
+}
+
+/* Menu com links simples para não ocupar muito espaço */
+.menu-principal {
+    margin-top: 12px;
+}
+
+.menu-principal a {
+    color: #d7e5ea;
+    text-decoration: none;
+    margin: 8px;
+}
+
+/* Muda a cor quando o mouse passa sobre os links */
+.menu-principal a:hover {
+    color: #65b5c9;
+    text-decoration: underline;
+}
+
+/* Limita a largura e centraliza o conteúdo */
+main {
+    width: 92%;
+    max-width: 1200px;
+    margin: 30px auto;
+}
+
+/* Fundo e espaçamento para separar melhor as seções */
+section {
+    background-color: #1b2b38;
+    padding: 25px;
+    margin-bottom: 25px;
+    border-radius: 8px;
+}
+
+/* Faixas laterais ajudam a diferenciar as seções */
+.secao-produtos {
+    border-left: 4px solid #287a91;
+}
+
+.secao-categorias {
+    border-left: 4px solid #65b5c9;
+}
+
+.secao-fornecedores {
+    border-left: 4px solid #526b79;
+}
+
+.secao-cadastro {
+    border-left: 4px solid #287a91;
+}
+
+/* Cores claras para destacar os títulos */
+h2 {
+    color: #65b5c9;
+    margin-top: 0;
+}
+
+h3 {
+    color: #8ac9d8;
+}
+
+/* Espaçamento para facilitar a leitura das listas */
+ul, ol {
+    line-height: 1.8;
+}
+
+dt {
+    color: #65b5c9;
+    font-weight: bold;
+    margin-top: 12px;
+}
+
+dd {
+    margin-bottom: 10px;
+}
+
+/* Tabelas organizadas para facilitar a comparação dos produtos */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+    background-color: #172631;
+}
+
+th, td {
+    border: 1px solid #405765;
+    padding: 12px;
+    text-align: left;
+}
+
+/* Azul mais forte no cabeçalho para destacar as colunas */
+th {
+    background-color: #287a91;
+    color: white;
+}
+
+/* Alterna o fundo das linhas para facilitar a leitura */
+tr:nth-child(even) {
+    background-color: #203441;
+}
+
+/* Espaçamento para organizar os campos do formulário */
+form {
+    line-height: 2;
+}
+
+fieldset {
+    border: 1px solid #405765;
+    border-radius: 5px;
+    margin-bottom: 15px;
+    padding: 15px;
+}
+
+legend {
+    color: #65b5c9;
+}
+
+/* Campos escuros para manter o padrão visual do site */
+input, select, textarea {
+    padding: 9px;
+    margin: 5px 0;
+    border: 1px solid #526b79;
+    border-radius: 4px;
+    background-color: #101820;
+    color: white;
+    max-width: 100%;
+}
+
+/* Destaque nos campos selecionados */
+input:focus, select:focus, textarea:focus {
+    outline: 2px solid #65b5c9;
+}
+
+/* Botões com azul para combinar com os outros elementos */
+button {
+    background-color: #287a91;
+    color: white;
+    border: none;
+    padding: 10px 18px;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-right: 5px;
+}
+
+/* Efeito visual ao passar o mouse sobre os botões */
+button:hover {
+    background-color: #65b5c9;
+    color: #101820;
+}
+
+/* Rodapé com as mesmas cores do cabeçalho */
+footer {
+    background-color: #1b2b38;
+    color: #d7e5ea;
+    text-align: center;
+    padding: 15px;
+    border-top: 3px solid #287a91;
+}
+
+/* Ajustes para o site funcionar melhor em celulares */
+@media (max-width: 700px) {
+    main {
+        width: 95%;
+    }
+
+    section {
+        padding: 15px;
+    }
+
+    /* Permite rolar tabelas largas na horizontal */
+    table {
+        display: block;
+        overflow-x: auto;
+    }
+}
